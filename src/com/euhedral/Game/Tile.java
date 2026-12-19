@@ -11,15 +11,14 @@ public class Tile {
     public int width, height;
     public Position pos;
 
-    int imageScrollinginterval;
+//    int imageScrollinginterval;
     Animation anim;
 
     public Tile(int x, int y, int size) {
         pos = new Position(x,y);
         width = size;
         height = width;
-        imageScrollinginterval = height * 2;
-
+//        imageScrollinginterval = height * 2;
         BufferedImage[] sea = GameController.getTexture().sea;
         anim = new Animation(9, sea);
 //        anim.setMode(1);
@@ -29,10 +28,10 @@ public class Tile {
         anim.runAnimation();
         pos.y += Background.getScrollRate();
 
-        int factor = Engine.HEIGHT / height;
+//        int factor = Engine.HEIGHT / height;
 
-        if (pos.y > height * factor) {
-            pos.y = -height + 3;
+        if (pos.y > Engine.HEIGHT) {
+            pos.y = -height + 2;
         }
     }
 
