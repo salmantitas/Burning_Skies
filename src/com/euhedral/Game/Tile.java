@@ -18,7 +18,7 @@ public class Tile {
         pos = new Position(x,y);
         width = size;
         height = width;
-        imageScrollinginterval = height * 2 - 2;
+        imageScrollinginterval = height * 2;
 
         BufferedImage[] sea = GameController.getTexture().sea;
         anim = new Animation(9, sea);
